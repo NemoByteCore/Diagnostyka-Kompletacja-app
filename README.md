@@ -1,3 +1,5 @@
+<p align="center"><img src="ikona.png" width="120" alt=""></p>
+
 # Kompletacja — aplikacja na Androida
 
 Zdjęcie listy wydania → pozycje po jednej na ekranie → „ZEBRANE” → następna.
@@ -18,7 +20,7 @@ Bez konta i bez logowania.
 2. Otwórz pobrany plik (z powiadomienia albo z folderu Pobrane).
 3. Jeśli telefon zapyta — zezwól na instalowanie z tego źródła.
 4. Jeśli pojawi się „Play Protect” — wybierz „Zainstaluj mimo to”.
-5. Gotowe. O nowych wersjach aplikacja powiadomi sama.
+5. Gotowe. O nowych wersjach aplikacja powiadomi sama — co się zmieniło, widać w [wydaniach](https://github.com/NemoByteCore/Diagnostyka-Kompletacja-app/releases).
 
 Wymaga Androida 8.0 lub nowszego. Odczyt list działa bez internetu.
 
